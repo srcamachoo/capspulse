@@ -1,0 +1,42 @@
+# Visual Studio / .NET build & IDE artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Publish & portable output folders
+publish/
+exportable/
+
+# Store build staging, symbols, temp PRI config and packages
+store/out/
+store/staging/
+store/symbols/
+store/pri_stage/
+store/priconfig.xml
+
+# Compiled packages, archives and local test certificates
+*.zip
+*.msix
+*.msixupload
+*.appxsym
+*.appx
+*.appxbundle
+*.msixbundle
+*.cer
+*.pfx
+*.pdb
+
+# Local assistant instructions (excluded from Git repository)
+GEMINI.md
+
+# Windows / OS files
+Thumbs.db
+desktop.ini

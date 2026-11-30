@@ -1,0 +1,9 @@
+{
+  "IdentityName": "BaluarteSoluciones.CapsPulse-CapsLockIndicator",
+  "Publisher": "CN=60F5509F-4514-4265-8126-ABD597194FBE",
+  "PublisherDisplayName": "Baluarte Soluciones",
+  "PackageDisplayName": "CapsPulse - Caps Lock Indicator",
+  "Description": "Indicador visual discreto en pantalla para Bloq Mayús (Caps Lock) con soporte multimonitor.",
+  "Version": "1.1.0.0",
+  "DefaultLanguage": "es"
+}
